@@ -8,13 +8,13 @@ I designed and built the energy part of a smart house scale model: two small sol
 
 ## Project context
 
-This was my licence (bachelor) thesis in electronics at USTHB, Algiers, in 2022-2023. The smart house was a larger student project with several parts: lighting, security, temperature control and energy. I took part in the whole project, but **the energy management part is the one I did on my own**: sizing the PV system for a real house, choosing the parts for the scale model, wiring and soldering the power chain, and testing it.
+This was my licence (bachelor) thesis in electronics at USTHB, in 2022-2023. The smart house was a larger student project with several parts: lighting, security, temperature control and energy. I took part in the whole project, but **the energy management part is the one I did on my own**: sizing the PV system for a real house, choosing the parts for the scale model, wiring and soldering the power chain, and testing it.
 
 The Python code was not part of the thesis. I added it afterwards so every number in the report could be recomputed and checked automatically.
 
 ## Why a solar supply, and why these parts?
 
-Algeria gets a lot of sun but solar is still rare in homes, so the idea was to show on a small scale how a house could run on its own PV system. For the model I needed something cheap and easy to source:
+The idea was to show on a small scale how a house could run on its own PV system. For the model I needed something cheap and easy to source:
 
 - **TP4056** to charge the Li-ion cell safely. It wants about 4.5 to 6 V at its input (8 V absolute max), which is why the two 6 V panels are wired **in parallel**, not in series: in series they would give 12 V and destroy the charger.
 - **XL6009 boost** because one Li-ion cell (3.7 V nominal) is too low for the Uno's Vin pin, which needs 7 to 12 V. I set it to about 9 V.
@@ -38,7 +38,7 @@ Algeria gets a lot of sun but solar is still rare in homes, so the idea was to s
 
 ### Sizing for a real house (thesis, chapter II)
 
-With an average of 5 sun hours per day in Algiers and a correction factor K = 0.65, the peak power is Pc = E / (K x 5).
+With an average of 5 sun hours per day and a correction factor K = 0.65, the peak power is Pc = E / (K x 5).
 
 | Loads | Daily energy | Peak power needed |
 |---|---|---|
@@ -128,4 +128,4 @@ pytest -v                   # checks the results against hand calculations
 Engineering student, M2 Electronic and Communicating Systems, Université de Lorraine  
 [GitHub](https://github.com/amine-belkacem) · [LinkedIn](https://www.linkedin.com/in/mohamed-amine-belkacem-262582391)
 
-Licence thesis, USTHB (Algiers), 2023.
+Licence thesis, USTHB, 2023.
