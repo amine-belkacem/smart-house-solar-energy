@@ -17,7 +17,7 @@ from pathlib import Path
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 
-# Values used in the thesis for Algiers
+# Values used in the thesis
 SUN_HOURS = 5.0      # average daily sunshine, between 2 and 8 h/day
 K_FACTOR = 0.65      # correction factor, usually 0.55 to 0.75
 
